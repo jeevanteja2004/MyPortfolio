@@ -279,7 +279,7 @@ function Home() {
                 </div>
                 <div style={{ display: "flex", justifyContent: "space-around", alignSelf: "center", marginTop: "20px", width: "300px" }} className="x">
                     <button style={{ backgroundColor: "#dae2e7ff", borderRadius: "50%", width: "45px", height: "45px", display: "flex", flexDirection: "row", justifyContent: "center", alignItems: "center" }} className={`${theme?"round-btn-dark":"round-btn-light"}`}>
-                        <a href="https://www.linkedin.com/in/jeevanteja/" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin" style={{ fontSize: "20px" }}></i></a>
+                        <a href="https://www.linkedin.com/in/jeevanteja334/" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin" style={{ fontSize: "20px" }}></i></a>
                     </button>
                     <button style={{ backgroundColor: "#dae2e7ff", borderRadius: "50%", width: "45px", height: "45px", display: "flex", flexDirection: "row", justifyContent: "center", alignItems: "center" }} className={`${theme?"round-btn-dark":"round-btn-light"}`}>
 
