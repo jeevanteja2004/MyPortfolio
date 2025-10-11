@@ -3,21 +3,21 @@ import Particles from "../Particles";
 
 import "./Projects.css"
 import Emojigame from "../assets/Emojigame.png"
-import PasswordManager from "../assets/PasswordManager.png"
+
 
 import jobbyApp from "../assets/jobbyApp.png"
 import Resort from "../assets/Resort.png"
 import moneyManager from "../assets/moneyManager.png"
 import nxtTrandz from "../assets/nxtTrandz.png"
 import nxtWatch from "../assets/nxtWatch.png"
-
+import airesume from "../assets/airesume.png"
 import {useSelector} from "react-redux";
 import { changeThemeSwitch } from "../store/Slices/themeSwitcher";
 
 const projects = [
 
     { name: "Emoji Game", displayImg: Emojigame, livedemo: " https://emojigame334.ccbp.tech/ ", type: "frontend", techstack: ["HTML", "CSS", "React.js"] },
-    { name: "Password Manager", displayImg: PasswordManager, livedemo: "https://passmanager334.ccbp.tech/", type: "frontend", techstack: ["HTML", "CSS", "React.js"] },
+    { name: "AI Resume Builder", displayImg: airesume, livedemo: "https://ai-resume-builder-jet-chi.vercel.app/", type: "frontend", techstack: ["HTML", "CSS", "React.js"] },
     { name: "Money Manager", displayImg: moneyManager, livedemo: "https://money334.ccbp.tech/", type: "frontend", techstack: ["HTML", "CSS", "React.js"] },
     { name: "NxtTrandz", displayImg: nxtTrandz, livedemo: "https://nxttrandz334.ccbp.tech/", type: "frontend", techstack: ["HTML", "CSS", "React.js", "API", "Authentication"] },
     { name: "JobbyApp", displayImg: jobbyApp, livedemo: "https://jobby334.ccbp.tech/login", type: "frontend", techstack: ["username:rahul", "password:rahul@2021", "HTML", "CSS", "React.js", "API", "Authentication"] },
